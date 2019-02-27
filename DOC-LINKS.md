@@ -64,3 +64,5 @@ module.exports = HelloWorld;
 * [react-native-qrcode-scanner](https://www.npmjs.com/package/react-native-qrcode-scanner)
 ## Camera
 * [youTube Resource](https://www.youtube.com/watch?v=S-HVfH7BVIQ) how to use camera / 
+### `BarCodeScanner`
+* [barCodeScanner with qr capability](https://docs.expo.io/versions/latest/sdk/bar-code-scanner/)
