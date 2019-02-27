@@ -106,3 +106,5 @@ export default class BarcodeScannerExample extends React.Component {
   }
 }
 ```
+### image manipulation with expo:
+* [imageManipulator] (https://docs.expo.io/versions/v32.0.0/sdk/imagemanipulator/)
