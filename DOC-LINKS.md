@@ -62,3 +62,5 @@ module.exports = HelloWorld;
 
 ```
 * [react-native-qrcode-scanner](https://www.npmjs.com/package/react-native-qrcode-scanner)
+## Camera
+* [youTube Resource](https://www.youtube.com/watch?v=S-HVfH7BVIQ) how to use camera / 
